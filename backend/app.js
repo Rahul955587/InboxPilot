@@ -12,7 +12,7 @@ const dashboardRoutes = require('./routes/dashboardRoutes');
 const { notFound, errorHandler } = require('./middleware/errorMiddleware');
 
 /**
- * Create and configure the Express application.
+ * Create and configure the Express application
  */
 function createApp() {
   const app = express();
