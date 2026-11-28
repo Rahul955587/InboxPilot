@@ -129,7 +129,10 @@ async function startGoogleOAuth(req, res, next) {
  * GET /auth/google/callback
  */
 async function googleOAuthCallback(req, res, next) {
-  const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+  const frontendUrl = (process.env.FRONTEND_URL || 'http://localhost:5173')
+    .split(',')[0]
+    .trim()
+    .replace(/\/+$/, '');
 
   try {
     const { code, state, error } = req.query;
