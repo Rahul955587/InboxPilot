@@ -9,12 +9,12 @@ export default defineConfig({
     proxy: {
       "/api": {
         //target: 'http://localhost:3001',
-        target: "https://inboxpilot-backend-qm4l.onrender.com",
+        target: "https://inboxpilot-backend-44ov.onrender.com",
         changeOrigin: true,
       },
       "/auth": {
         //target: "http://localhost:3001",
-        target: "https://inboxpilot-backend-qm4l.onrender.com",
+        target: "https://inboxpilot-backend-44ov.onrender.com",
         changeOrigin: true,
       },
     },
