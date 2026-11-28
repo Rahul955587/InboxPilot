@@ -7,12 +7,14 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      '/api': {
-        target: 'http://localhost:3001',
+      "/api": {
+        //target: 'http://localhost:3001',
+        target: "https://inboxpilot-backend-qm4l.onrender.com",
         changeOrigin: true,
       },
-      '/auth': {
-        target: 'http://localhost:3001',
+      "/auth": {
+        //target: "http://localhost:3001",
+        target: "https://inboxpilot-backend-qm4l.onrender.com",
         changeOrigin: true,
       },
     },
